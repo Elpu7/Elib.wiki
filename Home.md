@@ -1,6 +1,6 @@
 Elib is a client-side configuration library for Minecraft mods. It provides JSON config storage, small UI helpers, and an in-game list that can open config screens registered by other mods.
 
-This wiki documents **Elib 1.3+26.3** for **Minecraft 26.3** and **Java 25**. Use the artifact that matches your mod loader: Fabric, NeoForge, or Quilt.
+This wiki documents **Elib 1.4+26.3** for **Minecraft 26.3** and **Java 25**. Use the artifact that matches your mod loader: Fabric, NeoForge, or Quilt.
 
 ## Start here
 
@@ -15,5 +15,5 @@ Elib does **not** generate a complete settings screen for your mod. Your mod own
 
 - [Source code](https://github.com/Elpu7/Elib)
 - [Maven repository](https://maven.elpu7.dev/#/releases)
-- Javadoc JARs: [Fabric](https://maven.elpu7.dev/releases/dev/elpu7/elib-fabric/1.3+26.3/elib-fabric-1.3+26.3-javadoc.jar), [NeoForge](https://maven.elpu7.dev/releases/dev/elpu7/elib-neoforge/1.3+26.3/elib-neoforge-1.3+26.3-javadoc.jar), [Quilt](https://maven.elpu7.dev/releases/dev/elpu7/elib-quilt/1.3+26.3/elib-quilt-1.3+26.3-javadoc.jar)
+- Javadoc JARs: [Fabric](https://maven.elpu7.dev/releases/dev/elpu7/elib-fabric/1.4+26.3/elib-fabric-1.4+26.3-javadoc.jar), [NeoForge](https://maven.elpu7.dev/releases/dev/elpu7/elib-neoforge/1.4+26.3/elib-neoforge-1.4+26.3-javadoc.jar), [Quilt](https://maven.elpu7.dev/releases/dev/elpu7/elib-quilt/1.4+26.3/elib-quilt-1.4+26.3-javadoc.jar)
 
