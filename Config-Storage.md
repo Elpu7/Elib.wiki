@@ -1,5 +1,3 @@
-# Config Storage
-
 `JsonConfigStore<T>` stores one JSON file. Your mod supplies the config class, defaults, validation, file path, and the point at which changes are saved.
 
 ```java
