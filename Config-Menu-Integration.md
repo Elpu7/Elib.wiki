@@ -1,5 +1,3 @@
-# Config Menu Integration
-
 Use `ElibConfigRegistry` to put a button for your mod in Elib's **Mod settings** list. Registration only creates the shortcut; your mod must provide its own config `Screen`.
 
 Register once during your mod's client initialization, after initializing any config data that the screen needs:
