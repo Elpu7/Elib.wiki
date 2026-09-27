@@ -1,5 +1,3 @@
-# Getting Started
-
 Elib 1.3+26.3 targets Minecraft 26.3 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
 
 ## Add the Maven repository
