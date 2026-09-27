@@ -1,5 +1,3 @@
-# UI Helpers
-
 Elib provides small pieces for a config screen. Your mod still owns the screen layout and decides when to save.
 
 ## Numeric slider
