@@ -1,6 +1,3 @@
-
-# Elib
-
 Elib is a client-side configuration library for Minecraft mods. It provides JSON config storage, small UI helpers, and an in-game list that can open config screens registered by other mods.
 
 This wiki documents **Elib 1.3+26.3** for **Minecraft 26.3** and **Java 25**. Use the artifact that matches your mod loader: Fabric, NeoForge, or Quilt.
