@@ -1,4 +1,4 @@
-Elib 1.3+26.3 targets Minecraft 26.3 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
+Elib 1.4+26.3 targets Minecraft 26.3 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
 
 ## Add the Maven repository
 
@@ -18,9 +18,9 @@ These Groovy Gradle examples use the same `implementation` configuration as the 
 
 | Loader | Dependency |
 | --- | --- |
-| Fabric | `implementation 'dev.elpu7:elib-fabric:1.3+26.3'` |
-| NeoForge | `implementation 'dev.elpu7:elib-neoforge:1.3+26.3'` |
-| Quilt | `implementation 'dev.elpu7:elib-quilt:1.3+26.3'` |
+| Fabric | `implementation 'dev.elpu7:elib-fabric:1.4+26.3'` |
+| NeoForge | `implementation 'dev.elpu7:elib-neoforge:1.4+26.3'` |
+| Quilt | `implementation 'dev.elpu7:elib-quilt:1.4+26.3'` |
 
 Add only the line for your loader. If your build uses a different dependency configuration for mod JARs, use that configuration instead. Do not shade Elib into your mod: users need Elib installed as a separate mod.
 
@@ -30,7 +30,7 @@ Your mod's loader metadata must require `elib` at runtime. As an example, a Fabr
 
 ```json
 "depends": {
-  "elib": ">=1.3+26.3",
+  "elib": ">=1.4+26.3",
   "fabric-api": "*"
 }
 ```
