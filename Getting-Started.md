@@ -1,4 +1,4 @@
-Elib 1.4+26.3 targets Minecraft 26.3 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
+Elib 1.5.1+26.3 targets Minecraft 26.3 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
 
 ## Add the Maven repository
 
@@ -18,24 +18,76 @@ These Groovy Gradle examples use the same `implementation` configuration as the 
 
 | Loader | Dependency |
 | --- | --- |
-| Fabric | `implementation 'dev.elpu7:elib-fabric:1.4+26.3'` |
-| NeoForge | `implementation 'dev.elpu7:elib-neoforge:1.4+26.3'` |
-| Quilt | `implementation 'dev.elpu7:elib-quilt:1.4+26.3'` |
+| Fabric | `implementation 'dev.elpu7:elib-fabric:1.5.1+26.3'` |
+| NeoForge | `implementation 'dev.elpu7:elib-neoforge:1.5.1+26.3'` |
+| Quilt | `implementation 'dev.elpu7:elib-quilt:1.5.1+26.3'` |
 
 Add only the line for your loader. If your build uses a different dependency configuration for mod JARs, use that configuration instead. Do not shade Elib into your mod: users need Elib installed as a separate mod.
 
 ## Declare the runtime dependency
 
-Your mod's loader metadata must require `elib` at runtime. As an example, a Fabric `fabric.mod.json` can include:
+Your mod's loader metadata must require `elib` at runtime. Merge the relevant example into your existing metadata, keeping your other dependencies.
+
+### Fabric
+
+In `fabric.mod.json`, add these entries to `depends`:
 
 ```json
-"depends": {
-  "elib": ">=1.4+26.3",
-  "fabric-api": "*"
+{
+  "depends": {
+    "elib": ">=1.5.1+26.3",
+    "fabric-api": "*"
+  }
 }
 ```
 
-Elib's Fabric build requires Fabric API. Declare it if your Fabric mod needs Elib. For NeoForge, add an `elib` dependency to `neoforge.mods.toml`; for Quilt, add it to `quilt.mod.json`. Specify the minimum Elib version that your mod has actually been tested with. If you publish on Modrinth, also mark Elib as a required project dependency for each loader-specific version.
+Elib's Fabric build requires [Fabric API](https://modrinth.com/mod/fabric-api). Include it in your development run and require it in your release metadata.
 
-Once the dependency is available, continue with [[Config-Menu-Integration|Config Menu Integration]] or [[Config-Storage|Config Storage]]. You can use either feature independently.
+### NeoForge
 
+In `META-INF/neoforge.mods.toml`, add this block. Replace `examplemod` with your mod ID:
+
+```toml
+[[dependencies.examplemod]]
+modId = "elib"
+type = "required"
+versionRange = "[1.5.1+26.3,)"
+ordering = "NONE"
+side = "CLIENT"
+```
+
+### Quilt
+
+In `quilt.mod.json`, add an Elib entry to `quilt_loader.depends`:
+
+```json
+{
+  "quilt_loader": {
+    "depends": [
+      {
+        "id": "elib",
+        "versions": ">=1.5.1+26.3"
+      }
+    ]
+  }
+}
+```
+
+Elib's native Quilt build does not require Fabric API. Use the Quilt JAR in Quilt profiles.
+
+### Release dependencies
+
+Use the minimum Elib version your mod has actually been tested with. These examples require 1.5.1+26.3, including the shared language support and language-picker mouse fix.
+
+If you publish on Modrinth, mark **Elib as Required** on every loader-specific version. Also mark **Fabric API as Required** for Fabric versions. A mention in the description or changelog does not replace the version's dependency setting.
+
+Mod Menu is optional for Elib on Fabric and Quilt. Elib can also be opened from Minecraft's Options menu.
+
+## Choose the features you need
+
+Call Elib's UI and language APIs during client initialization or on the client thread, and keep them out of dedicated-server initialization.
+
+- [[Config Menu Integration|Config-Menu-Integration]] — register an existing settings screen.
+- [[Localization]] — use the shared language preference.
+- [[Config Storage|Config-Storage]] — load and save your settings.
+- [[UI Helpers|UI-Helpers]] — add sliders, boolean options, and reset feedback.
