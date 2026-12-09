@@ -1,4 +1,4 @@
-Elib 1.5.1+26.3 provides one language preference for Elib and registered mods. Players choose it in **Elib Config → Language**. It changes registered mods' translated text while leaving Minecraft's own language unchanged.
+Elib 1.5.1+26.4 provides one language preference for Elib and registered mods. Players choose it in **Elib Config → Language**. It changes registered mods' translated text while leaving Minecraft's own language unchanged.
 
 The default is **Automatic**: use the Minecraft client's locale when it is in Elib's supported list; otherwise use English (`en_us`). Players can also choose a supported language explicitly. The same preference is used on Fabric, NeoForge, and Quilt.
 
