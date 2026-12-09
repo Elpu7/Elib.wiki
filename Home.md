@@ -20,5 +20,5 @@ Elib's language picker supports 20 languages. Elib bundles translations for its 
 - [Download on Modrinth](https://modrinth.com/mod/elib)
 - [Maven repository](https://maven.elpu7.dev/#/releases)
 - Online Javadoc for 1.5.1+26.4: [Fabric](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/1.5.1+26.4), [NeoForge](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-neoforge/1.5.1+26.4), [Quilt](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-quilt/1.5.1+26.4)
-- Javadoc JARs: [Fabric](https://maven.elpu7.dev/releases/dev/elpu7/elib-fabric/1.5.1+26.3/elib-fabric-1.5.1+26.4-javadoc.jar), [NeoForge](https://maven.elpu7.dev/releases/dev/elpu7/elib-neoforge/1.5.1+26.4/elib-neoforge-1.5.1+26.4-javadoc.jar), [Quilt](https://maven.elpu7.dev/releases/dev/elpu7/elib-quilt/1.5.1+26.4/elib-quilt-1.5.1+26.4-javadoc.jar)
+- Javadoc JARs: [Fabric](https://maven.elpu7.dev/releases/dev/elpu7/elib-fabric/1.5.1+26.4/elib-fabric-1.5.1+26.4-javadoc.jar), [NeoForge](https://maven.elpu7.dev/releases/dev/elpu7/elib-neoforge/1.5.1+26.4/elib-neoforge-1.5.1+26.4-javadoc.jar), [Quilt](https://maven.elpu7.dev/releases/dev/elpu7/elib-quilt/1.5.1+26.4/elib-quilt-1.5.1+26.4-javadoc.jar)
 
