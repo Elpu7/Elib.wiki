@@ -1,4 +1,4 @@
-Elib 1.5.1+26.3 targets Minecraft 26.3 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
+Elib 1.5.1+26.4 targets Minecraft 26.4 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
 
 ## Add the Maven repository
 
@@ -18,9 +18,9 @@ These Groovy Gradle examples use the same `implementation` configuration as the 
 
 | Loader | Dependency |
 | --- | --- |
-| Fabric | `implementation 'dev.elpu7:elib-fabric:1.5.1+26.3'` |
-| NeoForge | `implementation 'dev.elpu7:elib-neoforge:1.5.1+26.3'` |
-| Quilt | `implementation 'dev.elpu7:elib-quilt:1.5.1+26.3'` |
+| Fabric | `implementation 'dev.elpu7:elib-fabric:1.5.1+26.4'` |
+| NeoForge | `implementation 'dev.elpu7:elib-neoforge:1.5.1+26.4'` |
+| Quilt | `implementation 'dev.elpu7:elib-quilt:1.5.1+26.4'` |
 
 Add only the line for your loader. If your build uses a different dependency configuration for mod JARs, use that configuration instead. Do not shade Elib into your mod: users need Elib installed as a separate mod.
 
@@ -35,7 +35,7 @@ In `fabric.mod.json`, add these entries to `depends`:
 ```json
 {
   "depends": {
-    "elib": ">=1.5.1+26.3",
+    "elib": ">=1.5.1+26.4",
     "fabric-api": "*"
   }
 }
@@ -51,7 +51,7 @@ In `META-INF/neoforge.mods.toml`, add this block. Replace `examplemod` with your
 [[dependencies.examplemod]]
 modId = "elib"
 type = "required"
-versionRange = "[1.5.1+26.3,)"
+versionRange = "[1.5.1+26.4,)"
 ordering = "NONE"
 side = "CLIENT"
 ```
@@ -66,7 +66,7 @@ In `quilt.mod.json`, add an Elib entry to `quilt_loader.depends`:
     "depends": [
       {
         "id": "elib",
-        "versions": ">=1.5.1+26.3"
+        "versions": ">=1.5.1+26.4"
       }
     ]
   }
