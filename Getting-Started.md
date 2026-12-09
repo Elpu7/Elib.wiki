@@ -77,7 +77,7 @@ Elib's native Quilt build does not require Fabric API. Use the Quilt JAR in Quil
 
 ### Release dependencies
 
-Use the minimum Elib version your mod has actually been tested with. These examples require 1.5.1+26.3, including the shared language support and language-picker mouse fix.
+Use the minimum Elib version your mod has actually been tested with. These examples require 1.5.1+26.4, including the shared language support and language-picker mouse fix.
 
 If you publish on Modrinth, mark **Elib as Required** on every loader-specific version. Also mark **Fabric API as Required** for Fabric versions. A mention in the description or changelog does not replace the version's dependency setting.
 
