@@ -1,6 +1,6 @@
 Elib is a client-side configuration library for Minecraft mods. It provides JSON config storage, UI helpers, a shared language setting, and an in-game list that opens config screens registered by other mods.
 
-This wiki documents **Elib 1.5.1+26.4** for **Minecraft 26.4** and **Java 25**. Use the artifact that matches your mod loader: Fabric, NeoForge, or Quilt.
+This wiki documents **Elib 1.5.2+26.4** for **Minecraft 26.4** and **Java 25**. Use the artifact that matches your mod loader: Fabric, NeoForge, or Quilt.
 
 ## Start here
 
@@ -19,6 +19,6 @@ Elib's language picker supports 20 languages. Elib bundles translations for its 
 - [Source code](https://github.com/Elpu7/Elib)
 - [Download on Modrinth](https://modrinth.com/mod/elib)
 - [Maven repository](https://maven.elpu7.dev/#/releases)
-- Online Javadoc for 1.5.1+26.4: [Fabric](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/1.5.1+26.4), [NeoForge](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-neoforge/1.5.1+26.4), [Quilt](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-quilt/1.5.1+26.4)
-- Javadoc JARs: [Fabric](https://maven.elpu7.dev/releases/dev/elpu7/elib-fabric/1.5.1+26.4/elib-fabric-1.5.1+26.4-javadoc.jar), [NeoForge](https://maven.elpu7.dev/releases/dev/elpu7/elib-neoforge/1.5.1+26.4/elib-neoforge-1.5.1+26.4-javadoc.jar), [Quilt](https://maven.elpu7.dev/releases/dev/elpu7/elib-quilt/1.5.1+26.4/elib-quilt-1.5.1+26.4-javadoc.jar)
+- Online Javadoc for 1.5.2+26.4: [Fabric](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/1.5.2+26.4), [NeoForge](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-neoforge/1.5.2+26.4), [Quilt](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-quilt/1.5.2+26.4)
+- Javadoc JARs: [Fabric](https://maven.elpu7.dev/releases/dev/elpu7/elib-fabric/1.5.2+26.4/elib-fabric-1.5.2+26.4-javadoc.jar), [NeoForge](https://maven.elpu7.dev/releases/dev/elpu7/elib-neoforge/1.5.2+26.4/elib-neoforge-1.5.2+26.4-javadoc.jar), [Quilt](https://maven.elpu7.dev/releases/dev/elpu7/elib-quilt/1.5.2+26.4/elib-quilt-1.5.2+26.4-javadoc.jar)
 
