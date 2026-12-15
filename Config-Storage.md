@@ -43,11 +43,18 @@ final class ExampleConfigManager {
 }
 ```
 
-Pass your loader's config directory to `initialize` during client startup. `load()` creates a missing file with defaults. If JSON is malformed, Elib backs up the file with a `.broken-<timestamp>` suffix before saving defaults. If the file cannot be read for another I/O reason, Elib uses defaults in memory without overwriting it.
+During client startup, pass your loader's config directory to `initialize`. The store uses the following rules when loading.
 
-`get()` returns the active, mutable object. Update it and call `save()` when your mod decides to persist a change. `save()` returns `false` if the write fails. The sanitizer must modify the supplied object **in place**; it cannot replace the object.
+- If the file is missing, `load()` creates it with the defaults.
+- If the JSON is malformed, Elib moves it to a `.broken-<timestamp>` backup before writing defaults.
+- If reading fails, or the backup cannot be created, Elib uses defaults in memory and blocks writes to protect the original file. `save()` will return `false`. Once the file or its permissions are fixed, load the configuration again or restart Minecraft.
 
-`JsonConfigStore` has no built-in reset button. To reset, restore your fields to their defaults, save, and then optionally call `ElibConfigNotifications.reset()` after a successful save. See [[UI-Helpers|UI Helpers]].
+Use `get()` to retrieve the active, mutable config. Fetch it again after calling `load()`, since loading can replace the object. Update the object when a setting changes and call `save()` when you want to persist it. The sanitizer must update the supplied object in place.
+
+Check the result of `save()` before showing a success message. If your screen updates live settings before saving, it can restore the previous values and display an error when the save fails.
+
+`JsonConfigStore` has no built-in reset button. To reset, restore your fields to their defaults, save, and then optionally call `ElibConfigNotifications.reset()` after a successful save. See [[UI Helpers|UI-Helpers]].
 
 For a complete working example, see [PieChart's config manager](https://github.com/Elpu7/PieChart/blob/master/common/src/client/java/dev/elpu7/piechart/client/PiechartConfigManager.java).
 
+See the [JsonConfigStore Javadoc](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/2.0.1+26.4/raw/dev/elpu7/elib/config/JsonConfigStore.html).

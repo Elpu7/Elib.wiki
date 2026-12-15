@@ -20,7 +20,22 @@ Call `slider.syncFromValue(newValue)` after an external reset. This updates the 
 
 ## Boolean option
 
-`ConfigWidgets.booleanOption(...)` creates a Minecraft `OptionInstance<Boolean>` from your translation keys, current value, and change callback. Add the resulting option to your own options screen; it does not create or lay out a screen for you.
+`ConfigWidgets.booleanOption(...)` creates a Minecraft `OptionInstance<Boolean>` using your label and tooltip keys, an initial value supplier, and a change callback. Minecraft displays the option's name and Elib supplies the localized On or Off value.
+
+```java
+import dev.elpu7.elib.client.gui.ConfigWidgets;
+import net.minecraft.client.OptionInstance;
+
+OptionInstance<Boolean> enabled = ConfigWidgets.booleanOption(
+    "option.examplemod.enabled",
+    "tooltip.examplemod.enabled",
+    () -> ExampleConfigManager.get().enabled,
+    value -> ExampleConfigManager.get().enabled = value
+);
+addRenderableWidget(enabled.createButton(minecraft.options));
+```
+
+When resetting settings on an open screen, set the new value on the `OptionInstance` and call `resetValue()` on its `AbstractCycleButton`, or rebuild the screen's widgets.
 
 ## Reset notification
 
@@ -35,3 +50,4 @@ if (ExampleConfigManager.save()) {
 }
 ```
 
+See the Javadoc for [ConfigWidgets](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/2.0.1+26.4/raw/dev/elpu7/elib/client/gui/ConfigWidgets.html) and [DoubleSliderWidget](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/2.0.1+26.4/raw/dev/elpu7/elib/client/gui/DoubleSliderWidget.html).

@@ -1,8 +1,8 @@
-Elib 1.5.2+26.4 targets Minecraft 26.4 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
+Elib 2.0.1+26.4 targets Minecraft 26.4 and Java 25. It runs on the client. Choose **one** Elib artifact for each loader-specific module of your mod.
 
 ## Add the Maven repository
 
-In the relevant Gradle project, add the release repository:
+Add the public release repository to the Gradle module that will use Elib. Maven downloads are available without signing in.
 
 ```groovy
 repositories {
@@ -18,11 +18,11 @@ These Groovy Gradle examples use the same `implementation` configuration as the 
 
 | Loader | Dependency |
 | --- | --- |
-| Fabric | `implementation 'dev.elpu7:elib-fabric:1.5.2+26.4'` |
-| NeoForge | `implementation 'dev.elpu7:elib-neoforge:1.5.2+26.4'` |
-| Quilt | `implementation 'dev.elpu7:elib-quilt:1.5.2+26.4'` |
+| Fabric | `implementation 'dev.elpu7:elib-fabric:2.0.1+26.4'` |
+| NeoForge | `implementation 'dev.elpu7:elib-neoforge:2.0.1+26.4'` |
+| Quilt | `implementation 'dev.elpu7:elib-quilt:2.0.1+26.4'` |
 
-Add only the line for your loader. If your build uses a different dependency configuration for mod JARs, use that configuration instead. Do not shade Elib into your mod: users need Elib installed as a separate mod.
+Add the dependency for your loader. If your build uses a dedicated configuration for mod JARs, add the dependency there. Users install Elib as a separate mod.
 
 ## Declare the runtime dependency
 
@@ -35,7 +35,7 @@ In `fabric.mod.json`, add these entries to `depends`:
 ```json
 {
   "depends": {
-    "elib": ">=1.5.2+26.4",
+    "elib": ">=2.0.1+26.4",
     "fabric-api": "*"
   }
 }
@@ -51,7 +51,7 @@ In `META-INF/neoforge.mods.toml`, add this block. Replace `examplemod` with your
 [[dependencies.examplemod]]
 modId = "elib"
 type = "required"
-versionRange = "[1.5.2+26.4,)"
+versionRange = "[2.0.1+26.4,)"
 ordering = "NONE"
 side = "CLIENT"
 ```
@@ -66,20 +66,20 @@ In `quilt.mod.json`, add an Elib entry to `quilt_loader.depends`:
     "depends": [
       {
         "id": "elib",
-        "versions": ">=1.5.2+26.4"
+        "versions": ">=2.0.1+26.4"
       }
     ]
   }
 }
 ```
 
-Elib's native Quilt build does not require Fabric API. Use the Quilt JAR in Quilt profiles.
+The native Quilt artifact is available on Maven and runs without Fabric API. Check the [Quilt game version list](https://meta.quiltmc.org/v3/versions/game) for launcher compatibility before targeting a final Minecraft release.
 
 ### Release dependencies
 
-Use the minimum Elib version your mod has actually been tested with. The examples use Elib 1.5.2+26.4.
+Use the minimum Elib version your mod has actually been tested with. The examples use Elib 2.0.1+26.4.
 
-If you publish on Modrinth, mark **Elib as Required** on every loader-specific version. Also mark **Fabric API as Required** for Fabric versions. A mention in the description or changelog does not replace the version's dependency setting.
+On Modrinth, add **Elib** as a **Required** dependency on each loader-specific version. Select an Elib release for the same Minecraft version and loader. For Fabric versions, also add **Fabric API** as **Required**.
 
 Mod Menu is optional for Elib on Fabric and Quilt. Elib can also be opened from Minecraft's Options menu.
 

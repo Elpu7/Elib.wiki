@@ -1,6 +1,6 @@
-Elib 1.5.2+26.4 provides one language preference for Elib and registered mods. Players choose it in **Elib Config → Language**. It changes registered mods' translated text while leaving Minecraft's own language unchanged.
+Elib 2.0.1+26.4 provides one language preference for Elib and registered mods. Players choose it in **Elib Config → Language**. It changes registered mods' translated text while leaving Minecraft's own language unchanged.
 
-The default is **Automatic**: use the Minecraft client's locale when it is in Elib's supported list; otherwise use English (`en_us`). Players can also choose a supported language explicitly. The same preference is used on Fabric, NeoForge, and Quilt.
+The default is **Minecraft language**. Elib follows the client's locale when supported and uses English (`en_us`) otherwise. Players can also select a supported language explicitly. The preference works on Fabric, NeoForge, and Quilt.
 
 ## Register your mod
 
@@ -120,4 +120,4 @@ The picker currently supports these 20 locales. Adding a translation file alone 
 
 Elib refreshes its language overlay when the player changes its language setting and when Minecraft reloads its language. Call `ElibLanguage.refresh()` on the client thread if your own code needs to reapply the current preference. Use `Component.translatable(...)` rather than caching already translated strings.
 
-For API details, see [ElibLanguage Javadoc](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/1.5.2+26.4/raw/dev/elpu7/elib/client/ElibLanguage.html).
+For API details, see [ElibLanguage Javadoc](https://maven.elpu7.dev/javadoc/releases/dev/elpu7/elib-fabric/2.0.1+26.4/raw/dev/elpu7/elib/client/ElibLanguage.html).
